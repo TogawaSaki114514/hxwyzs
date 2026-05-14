@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>深圳市华夏技工学校 - 校园开放日 | 技能成才 匠心筑梦</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#c51e3a',
+                        secondary: '#d4af37',
+                        dark: '#1a1a1a',
+                        light: '#f8f9fa'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -12px rgba(0, 0, 0, 0.15);
+        }
+        .img-fluid {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        a.image-link {
+            display: block;
+            cursor: pointer;
+        }
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #c51e3a;
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+            cursor: pointer;
+            z-index: 99;
+            transition: all 0.2s ease;
+        }
+        .back-to-top:hover {
+            background-color: #a01830;
+            transform: scale(1.05);
+        }
+        @media (max-width: 640px) {
+            .back-to-top {
+                width: 42px;
+                height: 42px;
+                bottom: 20px;
+                right: 20px;
+            }
+        }
+    </style>
+</head>
+<body class="bg-light font-sans">
+    <!-- 导航栏 -->
+    <nav class="bg-primary text-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center space-x-3">
+                    <img src="0a84704f70e44653d6efad3181973b041_1_fullsize.jpg" alt="校徽" class="h-10 w-auto rounded-full border-2 border-white">
+                    <span class="text-xl font-bold tracking-wide">深圳市华夏技工学校</span>
+                </div>
+                <div class="hidden md:flex space-x-6">
+                    <a href="#about" class="hover:text-secondary transition-colors">学校概况</a>
+                    <a href="#majors" class="hover:text-secondary transition-colors">专业设置</a>
+                    <a href="#gallery" class="hover:text-secondary transition-colors">校园风采</a>
+                    <a href="#schedule" class="hover:text-secondary transition-colors">开放日日程</a>
+                    <a href="#interactive" class="hover:text-secondary transition-colors">互动专区</a>
+                    <a href="#contact" class="hover:text-secondary transition-colors">联系我们</a>
+                </div>
+                <button class="md:hidden text-2xl focus:outline-none" id="mobile-menu-btn">
+                    <i class="fa fa-bars"></i>
+                </button>
+            </div>
+            <div id="mobile-menu" class="hidden md:hidden pb-4 flex flex-col space-y-3">
+                <a href="#about" class="hover:text-secondary transition">学校概况</a>
+                <a href="#majors" class="hover:text-secondary transition">专业设置</a>
+                <a href="#gallery" class="hover:text-secondary transition">校园风采</a>
+                <a href="#schedule" class="hover:text-secondary transition">开放日日程</a>
+                <a href="#interactive" class="hover:text-secondary transition">互动专区</a>
+                <a href="#contact" class="hover:text-secondary transition">联系我们</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 主视觉横幅 -->
+    <section class="bg-gradient-to-r from-primary to-red-800 text-white py-20 relative">
+        <div class="container mx-auto px-4 text-center relative z-10">
+            <h1 class="text-4xl md:text-6xl font-bold mb-4 drop-shadow-lg">校园开放日 · 遇见华夏技工</h1>
+            <p class="text-xl md:text-2xl mb-6">技能成就梦想 匠心点亮未来</p>
+            <p class="text-lg mb-8">2026年5月15日 09:00-12:00 期待您的莅临</p>
+            <a href="#interactive" class="bg-secondary hover:bg-amber-500 text-dark font-bold py-3 px-10 rounded-full transition-all shadow-lg text-lg inline-block">🎁 进入互动专区</a>
+        </div>
+        <div class="absolute inset-0 bg-black opacity-20 pointer-events-none"></div>
+    </section>
+
+    <!-- 学校概况 -->
+    <section id="about" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-10 text-primary">🏫 学校概况</h2>
+            
+            <div class="flex justify-center mb-10">
+                <img src="0a84704f70e44653d6efad3181973b041_1_fullsize.jpg" alt="校徽" class="h-40 w-auto">
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 items-center">
+                <div class="space-y-4">
+                    <img src="微信图片_20260510022702_30_4.jpg" alt="校园环境1" class="rounded-xl shadow-md img-fluid">
+                    <img src="微信图片_20260510025539_34_4.jpg" alt="校园环境2" class="rounded-xl shadow-md img-fluid">
+                </div>
+                <div class="space-y-4 text-2xl leading-relaxed">
+                    <p>深圳市华夏技工学校是由华宇教育集团出资，经深圳市人力资源和社会保障局批准成立的全日制民办技工学校。学校交通便利，环境幽雅，设施齐全。</p>
+                    <p>设有医护健康、信息技术、现代服务、公共基础4个教研室，开设护理、口腔义齿制造、药物制剂、电子商务、计算机程序设计、幼儿教育、烹饪（中西面点）、汽车维修等9个特色专业，在校生近2000人。</p>
+                    <p>学校是深圳市养老护理服务高技能人才培养基地、“粤菜师傅”高技能人才培训基地，毕业生就业率连续多年保持98%以上，校企合作单位超50家。</p>
+                    <div class="grid grid-cols-2 gap-4 mt-6">
+                        <div class="bg-red-50 p-4 rounded-xl text-center"><span class="text-2xl font-bold text-primary">30+</span><div class="text-gray-600">专业教师</div></div>
+                        <div class="bg-red-50 p-4 rounded-xl text-center"><span class="text-2xl font-bold text-primary">9</span><div class="text-gray-600">特色专业</div></div>
+                        <div class="bg-red-50 p-4 rounded-xl text-center"><span class="text-2xl font-bold text-primary">98%</span><div class="text-gray-600">就业率</div></div>
+                        <div class="bg-red-50 p-4 rounded-xl text-center"><span class="text-2xl font-bold text-primary">50+</span><div class="text-gray-600">合作名企</div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 专业设置 -->
+    <section id="majors" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-primary">📚 特色专业</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                <div class="text-center bg-white rounded-xl shadow-md overflow-hidden">
+                    <a href="https://p26-flow-imagex-download-sign.byteimg.com/tos-cn-i-a9rns2rl98/aafa2ba9faaa472089d7ae47ad8f53f7.jpg~tplv-a9rns2rl98-24:720:720.jpg?lk3s=8e244e95&rcl=202605100332420DEB6840A5789AB4DA59&rrcfp=8a172a1a&x-expires=1778959963&x-signature=N8Uyy4EDK166Iy%2B%2FYr0doLxEOjw%3D" target="_blank" class="image-link">
+                        <img src="https://p26-flow-imagex-download-sign.byteimg.com/tos-cn-i-a9rns2rl98/aafa2ba9faaa472089d7ae47ad8f53f7.jpg~tplv-a9rns2rl98-24:720:720.jpg?lk3s=8e244e95&rcl=202605100332420DEB6840A5789AB4DA59&rrcfp=8a172a1a&x-expires=1778959963&x-signature=N8Uyy4EDK166Iy%2B%2FYr0doLxEOjw%3D" class="img-fluid" alt="计算机程序设计">
+                    </a>
+                    <p class="py-3 font-bold text-dark">计算机程序设计</p>
+                </div>
+                <div class="text-center bg-white rounded-xl shadow-md overflow-hidden">
+                    <a href="https://p3-flow-imagex-download-sign.byteimg.com/tos-cn-i-a9rns2rl98/18506da53a454c029022990b36bc9f2e.jpg~tplv-a9rns2rl98-24:720:720.jpg?lk3s=8e244e95&rcl=202605100343032C47300A941A8CB00E29&rrcfp=8a172a1a&x-expires=1778960583&x-signature=Wuj6eWHHKEQXHKYgHDc8n6UU7uw%3D" target="_blank" class="image-link">
+                        <img src="https://p3-flow-imagex-download-sign.byteimg.com/tos-cn-i-a9rns2rl98/18506da53a454c029022990b36bc9f2e.jpg~tplv-a9rns2rl98-24:720:720.jpg?lk3s=8e244e95&rcl=202605100343032C47300A941A8CB00E29&rrcfp=8a172a1a&x-expires=1778960583&x-signature=Wuj6eWHHKEQXHKYgHDc8n6UU7uw%3D" class="img-fluid" alt="计算机网络应用">
+                    </a>
+                    <p class="py-3 font-bold text-dark">计算机网络应用</p>
+                </div>
+                <div class="text-center bg-white rounded-xl shadow-md overflow-hidden">
+                    <a href="https://p3-flow-imagex-download-sign.byteimg.com/tos-cn-i-a9rns2rl98/277dadcaf8334b61bd531bcc447a1f4c.jpg~tplv-a9rns2rl98-24:720:720.jpg?lk3s=8e244e95&rcl=202605100331080CDEB97BEDAF988DB89F&rrcfp=8a172a1a&x-expires=1778959868&x-signature=uNd9%2BYBCGNJNYBAJl93yHdbpRwc%3D" target="_blank" class="image-link">
+                        <img src="https://p3-flow-imagex-download-sign.byteimg.com/tos-cn-i-a9rns2rl98/277dadcaf8334b61bd531bcc447a1f4c.jpg~tplv-a9rns2rl98-24:720:720.jpg?lk3s=8e244e95&rcl=202605100331080CDEB97BEDAF988DB89F&rrcfp=8a172a1a&x-expires=1778959868&x-signature=uNd9%2BYBCGNJNYBAJl93yHdbpRwc%3D" class="img-fluid" alt="电子商务">
+                    </a>
+                    <p class="py-3 font-bold text-dark">电子商务</p>
+                </div>
+                <div class="text-center bg-white rounded-xl shadow-md overflow-hidden">
+                    <a href="https://p11-flow-imagex-download-sign.byteimg.com/tos-cn-i-a9rns2rl98/c7fc7562a9c646ba89178939dc2ef6c4.jpg~tplv-a9rns2rl98-24:720:720.jpg?lk3s=8e244e95&rcl=20260510033459F013EA142040C07945CE&rrcfp=8a172a1a&x-expires=1778960100&x-signature=z158DR3EyHT6A97ut5zHNfneZUo%3D" target="_blank" class="image-link">
+                        <img src="https://p11-flow-imagex-download-sign.byteimg.com/tos-cn-i-a9rns2rl98/c7fc7562a9c646ba89178939dc2ef6c4.jpg~tplv-a9rns2rl98-24:720:720.jpg?lk3s=8e244e95&rcl=20260510033459F013EA142040C07945CE&rrcfp=8a172a1a&x-expires=1778960100&x-signature=z158DR3EyHT6A97ut5zHNfneZUo%3D" class="img-fluid" alt="幼儿教育">
+                    </a>
+                    <p class="py-3 font-bold text-dark">幼儿教育</p>
+                </div>
+                <div class="text-center bg-white rounded-xl shadow-md overflow-hidden">
+                    <a href="https://p26-flow-imagex-download-sign.byteimg.com/tos-cn-i-a9rns2rl98/7cd35e0e514b4a9a99ced1f4d99039ab.jpg~tplv-a9rns2rl98-24:720:720.jpg?lk3s=8e244e95&rcl=202605100355505403A77B42E00A05B04E&rrcfp=8a172a1a&x-expires=1778961350&x-signature=0GW0p%2BvnYVgyVbFaXF4sRiHH%2BvQ%3D" target="_blank" class="image-link">
+                        <img src="https://p26-flow-imagex-download-sign.byteimg.com/tos-cn-i-a9rns2rl98/7cd35e0e514b4a9a99ced1f4d99039ab.jpg~tplv-a9rns2rl98-24:720:720.jpg?lk3s=8e244e95&rcl=202605100355505403A77B42E00A05B04E&rrcfp=8a172a1a&x-expires=1778961350&x-signature=0GW0p%2BvnYVgyVbFaXF4sRiHH%2BvQ%3D" class="img-fluid" alt="烹饪">
+                    </a>
+                    <p class="py-3 font-bold text-dark">烹饪（中西面点）</p>
+                </div>
+                <div class="text-center bg-white rounded-xl shadow-md overflow-hidden">
+                    <a href="https://p11-flow-imagex-download-sign.byteimg.com/tos-cn-i-a9rns2rl98/c1b3b9befad34298b651296f637825ca.jpg~tplv-a9rns2rl98-24:720:720.jpg?lk3s=8e244e95&rcl=2026051003382904EACF55216F64C1E786&rrcfp=8a172a1a&x-expires=1778960309&x-signature=SPPYt%2BV9nHa2wkhh2MuFTsWfgKY%3D" target="_blank" class="image-link">
+                        <img src="https://p11-flow-imagex-download-sign.byteimg.com/tos-cn-i-a9rns2rl98/c1b3b9befad34298b651296f637825ca.jpg~tplv-a9rns2rl98-24:720:720.jpg?lk3s=8e244e95&rcl=2026051003382904EACF55216F64C1E786&rrcfp=8a172a1a&x-expires=1778960309&x-signature=SPPYt%2BV9nHa2wkhh2MuFTsWfgKY%3D" class="img-fluid" alt="汽车维修">
+                    </a>
+                    <p class="py-3 font-bold text-dark">汽车维修</p>
+                </div>
+                <div class="text-center bg-white rounded-xl shadow-md overflow-hidden">
+                    <a href="https://p3-flow-imagex-download-sign.byteimg.com/tos-cn-i-a9rns2rl98/49f8e6d02c3f4aea979589f0dab59926.jpg~tplv-a9rns2rl98-24:720:720.jpg?lk3s=8e244e95&rcl=2026051003234112199257EAA00FFB1DF8&rrcfp=8a172a1a&x-expires=1778959422&x-signature=hwMKVeWyvEHykutojFxB2X5fcMY%3D" target="_blank" class="image-link">
+                        <img src="https://p3-flow-imagex-download-sign.byteimg.com/tos-cn-i-a9rns2rl98/49f8e6d02c3f4aea979589f0dab59926.jpg~tplv-a9rns2rl98-24:720:720.jpg?lk3s=8e244e95&rcl=2026051003234112199257EAA00FFB1DF8&rrcfp=8a172a1a&x-expires=1778959422&x-signature=hwMKVeWyvEHykutojFxB2X5fcMY%3D" class="img-fluid" alt="护理">
+                    </a>
+                    <p class="py-3 font-bold text-dark">护理</p>
+                </div>
+                <div class="text-center bg-white rounded-xl shadow-md overflow-hidden">
+                    <a href="https://p11-flow-imagex-download-sign.byteimg.com/tos-cn-i-a9rns2rl98/e9525d83447f49e2970d82097456a205.jpg~tplv-a9rns2rl98-24:720:720.jpg?lk3s=8e244e95&rcl=20260510032545409B3FADF4C35DB12DD0&rrcfp=8a172a1a&x-expires=1778959545&x-signature=KebP%2BFiYpuOksEPmIsc8%2FV2rj0g%3D" target="_blank" class="image-link">
+                        <img src="https://p11-flow-imagex-download-sign.byteimg.com/tos-cn-i-a9rns2rl98/e9525d83447f49e2970d82097456a205.jpg~tplv-a9rns2rl98-24:720:720.jpg?lk3s=8e244e95&rcl=20260510032545409B3FADF4C35DB12DD0&rrcfp=8a172a1a&x-expires=1778959545&x-signature=KebP%2BFiYpuOksEPmIsc8%2FV2rj0g%3D" class="img-fluid" alt="口腔义齿与药物制剂">
+                    </a>
+                    <p class="py-3 font-bold text-dark">口腔义齿制造 & 药物制剂</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 校园风采 -->
+    <section id="gallery" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-10 text-primary">🏞️ 校园风采</h2>
+            <p class="text-center text-gray-600 mb-12 max-w-2xl mx-auto">美丽校园，多彩生活——实训基地、学生活动、校园美景等您探索</p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover">
+                    <a href="images/微信图片_20260510200726_61_4.jpg" target="_blank" class="image-link">
+                        <img src="微信图片_20260510200726_61_4.jpg" alt="校园正门" class="img-fluid">
+                    </a>
+                  <div class="p-3 text-center">
+                        <p class="font-semibold text-dark">校园正门</p>
+                    <p class="text-sm text-gray-500">宏伟校门，迎接莘莘学子</p>
+</div>
+                </div>
+                <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover">
+                    <a href="微信图片_20260511094322_70_4.jpg" target="_blank" class="image-link">
+                        <img src="微信图片_20260511094322_70_4.jpg" alt="实训大楼" class="img-fluid">
+                    </a>
+                    <div class="p-3 text-center">
+                        <p class="font-semibold text-dark">现代化实训楼</p>
+                        <p class="text-sm text-gray-500">先进设备，理实一体教学</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover">
+                    <a href="微信图片_20260511121702_74_4.jpg" target="_blank" class="image-link">
+                        <img src="微信图片_20260511121702_74_4.jpg" alt="学生宿舍" class="img-fluid">
+                    </a>
+                    <div class="p-3 text-center">
+                        <p class="font-semibold text-dark">温馨宿舍</p>
+                        <p class="text-sm text-gray-500">空调热水，舒适生活</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover">
+                    <a href="微信图片_20260511092700_100_13.jpg" target="_blank" class="image-link">
+                        <img src="微信图片_20260511092700_100_13.jpg" alt="学校食堂" class="img-fluid">
+                    </a>
+                    <div class="p-3 text-center">
+                        <p class="font-semibold text-dark">智慧食堂</p>
+                        <p class="text-sm text-gray-500">营养美味，安全卫生</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover">
+                    <a href="微信图片_20260511081830_65_4.jpg" target="_blank" class="image-link">
+                        <img src="微信图片_20260511081830_65_4.jpg" alt="图书馆" class="img-fluid">
+                    </a>
+                    <div class="p-3 text-center">
+                        <p class="font-semibold text-dark">图书馆</p>
+                        <p class="text-sm text-gray-500">万卷藏书，静谧阅读</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover">
+                    <a href="微信图片_20260511121507_73_4.jpg" target="_blank" class="image-link">
+                        <img src="微信图片_20260511121507_73_4.jpg" alt="运动场" class="img-fluid">
+                    </a>
+                    <div class="p-3 text-center">
+                        <p class="font-semibold text-dark">标准运动场</p>
+                        <p class="text-sm text-gray-500">挥洒汗水，强健体魄</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover">
+                    <a href="微信图片_20260511163932_79_4.jpg" target="_blank" class="image-link">
+                        <img src="微信图片_20260511163932_79_4.jpg" alt="社团活动" class="img-fluid">
+                    </a>
+                    <div class="p-3 text-center">
+                        <p class="font-semibold text-dark">多彩社团</p>
+                        <p class="text-sm text-gray-500">青春舞台，绽放光芒</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover">
+                    <a href="微信图片_20260511152419_76_4.jpg" target="_blank" class="image-link">
+                        <img src="微信图片_20260511152419_76_4.jpg" alt="校企合作" class="img-fluid">
+                    </a>
+                    <div class="p-3 text-center">
+                        <p class="font-semibold text-dark">校企合作实训基地</p>
+                        <p class="text-sm text-gray-500">产教融合，就业无忧</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 开放日日程 -->
+    <section id="schedule" class="py-16 bg-white">
+        <div class="container mx-auto px-4 max-w-4xl">
+            <h2 class="text-3xl font-bold text-center mb-10 text-primary">📅 开放日日程</h2>
+            <div class="space-y-5">
+                <div class="flex flex-col md:flex-row gap-4 items-start bg-gray-50 p-5 rounded-2xl shadow">
+                    <div class="w-28 font-bold text-primary">08:50-09:00</div>
+                    <div><span class="font-semibold">签到入场</span><p class="text-gray-600">学校门口接待处领取资料包</p></div>
+                </div>
+                <div class="flex flex-col md:flex-row gap-4 items-start bg-gray-50 p-5 rounded-2xl shadow">
+                    <div class="w-28 font-bold text-primary">09:00-09:30</div>
+                    <div><span class="font-semibold">学校宣讲会</span><p class="text-gray-600">多功能报告厅 · 校长致辞+专业解读</p></div>
+                </div>
+                <div class="flex flex-col md:flex-row gap-4 items-start bg-gray-50 p-5 rounded-2xl shadow">
+                    <div class="w-28 font-bold text-primary">9:30-12:00</div>
+                    <div><span class="font-semibold">校园参观&专业体验课</span><p class="text-gray-600">实训楼/智慧教室/食堂/宿舍/各专业实训室互动</p></div>
+                </div>
+                <div class="flex flex-col md:flex-row gap-4 items-start bg-gray-50 p-5 rounded-2xl shadow">
+                    <div class="w-28 font-bold text-primary">11:00-11:30</div>
+                    <div><span class="font-semibold">午餐体验</span><p class="text-gray-600">学校食堂免费餐券</p></div>
+                </div>
+                <div class="flex flex-col md:flex-row gap-4 items-start bg-red-50 p-5 rounded-2xl shadow border-l-4 border-primary">
+                    <div class="w-28 font-bold text-primary">11:30-12:30</div>
+                    <div><span class="font-semibold">🎉 互动专区开放</span><p class="text-gray-600">操场舞台区 · 现场惊喜活动等您来</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 互动专区 -->
+    <section id="interactive" class="py-16 bg-gradient-to-br from-indigo-50 to-purple-50">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <div class="bg-white rounded-3xl shadow-2xl overflow-hidden">
+                    <div class="bg-gradient-to-r from-primary to-rose-700 py-6 text-center">
+                        <h2 class="text-3xl font-bold text-white">✨ 互动专区 ✨</h2>
+                        <p class="text-white/90">校园开放日特别企划</p>
+                    </div>
+                    <div class="p-6 md:p-8 text-center">
+                        <a href="https://picsum.photos/id/104/1200/600" target="_blank" class="card-hover rounded-2xl overflow-hidden shadow-lg block">
+                            <img src="微信图片_20260510055808_48_4.jpg" alt="开放日互动活动展示" class="w-96 h-auto mx-auto">
+                        </a>
+                        <p class="text-gray-600 mt-5 text-sm">
+                            ⭐ 欢迎各位家长、同学于5月15日亲临校园，参与丰富多彩的互动活动与专业体验。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系我们 -->
+    <section id="contact" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-8 text-primary">📍 联系我们</h2>
+            <p>&nbsp;</p>
+<div class="grid md:grid-cols-2 gap-8">
+        <div>
+                    <h3 class="text-xl font-bold">深圳市华夏技工学校</h3>
+                    <p class="mt-2 text-gray-600">地址：深圳市坪山区龙田街道同富裕路萤展花园</p>
+                    <p>📞 招生热线：0755-88888888&nbsp;&nbsp;18680392767</p>
+                    <p>📧 邮箱：info@huaxia.edu.cn</p>
+					<p>  &nbsp; &nbsp; &nbsp;↓官方公众号↓</p>
+					<img src="微信图片_20260511122912_75_4.jpg" alt="官方公众号" class="img-fluid" style="width: 150px; height: auto;">
+                    <div class="mt-4 flex space-x-3">
+                        <i class="fa fa-weixin text-2xl text-primary"></i>
+                        <i class="fa fa-weibo text-2xl text-primary"></i>
+                        <i class="fa fa-qq text-2xl text-primary"></i>
+                    </div>
+                </div>
+                
+			    <img src="ScreenShot_2026-05-13_203022_664.png" width="490">
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="bg-dark text-white py-8 text-center text-sm">
+        <p>© 2026 深圳市华夏技工学校 版权所有 | 技能成才 匠心报国</p>
+		<footer class="bg-dark py-8 text-center text-sm">
+    <p style="font-weight: bold; color: yellow;">本网页由25程序2班李奕鸣和25程序2班温易忠制作，本仅用于线下比赛展示，未经允许，请勿转发</p>
+    </footer>
+
+    <!-- 返回顶部按钮 -->
+    <div class="back-to-top" id="backToTopBtn" title="返回顶部">
+        <i class="fa fa-arrow-up" style="font-size: 24px;"></i>
+    </div>
+
+    <!-- 交互脚本 -->
+    <script>
+        (function() {
+            const menuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            if (menuBtn && mobileMenu) {
+                menuBtn.addEventListener('click', function() {
+                    mobileMenu.classList.toggle('hidden');
+                });
+            }
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    const targetId = this.getAttribute('href');
+                    if (targetId && targetId !== '#') {
+                        const targetElem = document.querySelector(targetId);
+                        if (targetElem) {
+                            e.preventDefault();
+                            targetElem.scrollIntoView({ behavior: 'smooth' });
+                            if (mobileMenu && !mobileMenu.classList.contains('hidden')) {
+                                mobileMenu.classList.add('hidden');
+                            }
+                        }
+                    }
+                });
+            });
+            const backBtn = document.getElementById('backToTopBtn');
+            if (backBtn) {
+                backBtn.addEventListener('click', function(e) {
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                });
+            }
+        })();
+    </script>
+</body>
+</html>
